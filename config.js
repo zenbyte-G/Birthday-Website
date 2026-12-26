@@ -19,20 +19,20 @@
 window.BDAY_CONFIG = {
 
   /* ---------- 1. Who it's for --------------------------------------------- */
-  name: "Baabyy",        // her name, the way you'd write it in a sentence
-  nickname: "Baby",      // what you call her. "" = use her name instead
-  lights: "",            // what the sign spells at the big moment.
+  name: "Sanjanaaa",        // her name, the way you'd write it in a sentence
+  nickname: "Sanjanaaa",      // what you call her. "" = use her name instead
+  lights: "Happy Birthday Sanjana",            // what the sign spells at the big moment.
                          // "" = her name. Up to 20 letters; spaces allowed.
                          // Examples: "BAABYY", "HBD BABY". Two words can wrap to two lines.
   portrait: "assets/images/person.png",   // her picture for the "Starring" slide. "" = none
 
   /* ---------- 2. Who it's from -------------------------------------------- */
-  from: "",              // your name. "" = your name is never shown anywhere
+  from: "Gunjan",              // your name. "" = your name is never shown anywhere
   replyLink: "",         // optional: a link she can tap at the very end to message you,
                          // e.g. "https://wa.me/6281234567890". "" = no button
 
   /* ---------- 3. Dates and clocks ----------------------------------------- */
-  birthdayDate: "",      // optional, written "YYYY-MM-DD", e.g. "2026-12-01".
+  birthdayDate: "2026-12-27",      // optional, written "YYYY-MM-DD", e.g. "2026-12-01".
                          // Before midnight of that day the page stays locked and shows
                          // a countdown. "" = never locked.
                          // Testing? Open index.html?preview to skip the lock.
@@ -148,7 +148,7 @@ a very happy birthday babyy ❤️
   // A line that uses {from} is simply not shown while "from" (part 2) is "".
   ui: {
     meta: {
-      title: "Happy birthday, {name}"                     // the browser tab
+      title: "Happy birthday, Sanjana"                     // the browser tab
     },
     chrome: {                                             // the thin bar at the top
       slate: "Scene {n} of {total}",
